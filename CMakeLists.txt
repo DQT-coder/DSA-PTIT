@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.26)
+project(StudyDSA)
+set(CMAKE_CXX_STANDARD 23)
+file(GLOB SOURCES "*.cpp")
+add_executable(StudyDSA ${SOURCES})
